@@ -1,0 +1,44 @@
+\documentclass{curriculo}
+\input{pessoal}
+\input{experiencia}
+\input{formacao}
+\input{habilidades}
+\begin{document}
+
+\cabecalho{\nomeCompleto}{
+  \telefone{} $|$ \href{mailto:\email}{\email} $|$
+  \href{\linkedinURL}{\linkedinTexto} $|$ \localPT
+}
+
+\section{Resumo Profissional}
+PREENCHER resumo em 3 ou 4 linhas: cargo e tempo de experiência, especialidade, melhor resultado.
+
+\section{Experiência Profissional}
+\begin{blocos}
+  \bloco{\expUmCargoPT}{\expUmEmpresa}{\expUmDatasPT}{\expUmLocalPT}
+  \begin{itens}
+    \item PREENCHER ação, contexto e resultado.
+    \item PREENCHER
+  \end{itens}
+
+  \bloco{\expDoisCargoPT}{\expDoisEmpresa}{\expDoisDatasPT}{\expDoisLocalPT}
+  \begin{itens}
+    \item PREENCHER
+  \end{itens}
+\end{blocos}
+
+\section{Formação}
+\begin{blocos}
+  \bloco{\cursoUmPT}{\cursoUmEscola}{\cursoUmAno}{\cursoUmLocal}
+\end{blocos}
+
+\section{Habilidades e Idiomas}
+\begin{itens}
+  \item \textbf{Principais:} \habilidadesPrincipaisPT
+  \item \textbf{Ferramentas:} \ferramentas
+  \item \textbf{Métodos:} \metodosPT
+  \item \textbf{Em estudo:} \emEstudoPT
+  \item \textbf{Idiomas:} \idiomasPT
+\end{itens}
+
+\end{document}
