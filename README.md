@@ -31,6 +31,8 @@ Abra uma conversa nova e peça, por exemplo:
 
 > Monte histórias STAR para minha entrevista de quinta.
 
+Se faltar informação, ela pergunta antes de escrever. Não precisa ter tudo pronto: "quero fazer meu currículo" já basta para começar.
+
 ## Cuidados
 
 - Seu currículo fica na pasta que você escolher, separado da skill. Se usar Git, deixe o repositório privado.

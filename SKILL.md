@@ -26,6 +26,17 @@ fatos       texto-base                             cópia adaptada
 5. **Adaptar a uma vaga não altera `dados/` nem `curriculos/`.** Fato novo que surgir na conversa entra primeiro em `dados/`, com o aval da pessoa.
 6. **Os dados são pessoais.** Não envie o conteúdo a serviços externos nem faça commit ou push sem pedido.
 
+## Antes de escrever: há informação suficiente?
+
+Faça esta checagem em todo pedido de currículo, novo ou adaptado. Primeiro leia o que a pessoa já enviou e o que existe em `dados/`; não pergunte o que já está lá.
+
+- **Não veio nada:** não gere currículo de exemplo. Peça o currículo antigo ou o texto do LinkedIn. Se ela não tiver, faça a entrevista de `references/coletar-fatos.md`.
+- **Falta algo essencial:** pergunte antes de escrever. O essencial está em "Mínimo para começar", no mesmo arquivo.
+- **Há o essencial, mas os itens estão fracos** (só tarefas, sem contexto ou resultado): pergunte sobre os 2 ou 3 mais importantes antes de redigir.
+- **Falta só o opcional:** siga em frente e diga no final o que deixaria o currículo mais forte.
+
+Como perguntar: até 5 perguntas por mensagem, das mais importantes para as menos, com um exemplo curto de resposta quando ajudar. Aceite "não sei" e "não tenho" sem insistir. Se ela pedir para seguir mesmo assim, faça com o que existe, deixe `PREENCHER` no que for essencial, omita o resto e avise que ainda não está pronto para enviar.
+
 ## Scripts
 
 Rode com `python3` (no Windows, `python` ou `py`). `<skill>` é a pasta deste arquivo.
